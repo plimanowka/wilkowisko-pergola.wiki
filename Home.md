@@ -6,8 +6,8 @@
 
 Lista materiałów na konstrukcję i barierki:
 
-![](/img/barierki_BOM.jpg)
+![](img/barierki_BOM.jpg)
 
 ### Mocowanie i mechanizm desek
 
-![](/img/uchwyt_deski.jpg)
+![](img/uchwyt_deski.jpg)
